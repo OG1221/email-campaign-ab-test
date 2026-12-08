@@ -1,0 +1,104 @@
+{
+  "data_source": "Hillstrom / MineThatData",
+  "customers": 64000,
+  "allocation_check": {
+    "expected_per_group": 21333.333333333332,
+    "chi_square": 0.20253125000000002,
+    "df": 2,
+    "p_value": 0.9036929575604195
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 42
+  },
+  "groups": {
+    "No E-Mail": {
+      "customers": 21306,
+      "buyers": 122,
+      "visits": 2262,
+      "purchase_rate": 0.005726086548390125,
+      "visit_rate": 0.10616727682343002,
+      "revenue_per_customer_usd": 0.6527893551112361
+    },
+    "Mens E-Mail": {
+      "customers": 21307,
+      "buyers": 267,
+      "visits": 3894,
+      "purchase_rate": 0.01253109306800582,
+      "visit_rate": 0.18275684047496127,
+      "revenue_per_customer_usd": 1.422616511005773
+    },
+    "Womens E-Mail": {
+      "customers": 21387,
+      "buyers": 189,
+      "visits": 3238,
+      "purchase_rate": 0.008837144059475383,
+      "visit_rate": 0.151400383410483,
+      "revenue_per_customer_usd": 1.0772015710478329
+    }
+  },
+  "comparisons_vs_control": {
+    "Mens E-Mail": {
+      "purchase": {
+        "difference_pp": 0.6805006519615695,
+        "relative_lift": 1.188421876286328,
+        "simultaneous_95_ci_pp": [
+          0.47410081830608597,
+          0.886900485617053
+        ],
+        "p_bonferroni": 3.046447001191117e-13
+      },
+      "spend": {
+        "difference_usd": 0.7698271558945368,
+        "exploratory_95_ci_usd": [
+          0.4901801777853905,
+          1.0534972565171938
+        ]
+      },
+      "baseline_standardized_differences": {
+        "recency": 0.006831532454259954,
+        "history": 0.00761286832154239,
+        "mens": -0.0045823256374879625,
+        "womens": 0.007588929691887142,
+        "newbie": -0.0008918953696535328,
+        "zip_code=Rural": 0.01365900039927897,
+        "zip_code=Surburban": -0.01174335672606268,
+        "zip_code=Urban": 0.0019722315768513645,
+        "channel=Multichannel": -0.004181536419632754,
+        "channel=Phone": -0.008275992307117473,
+        "channel=Web": 0.011013588354428299
+      }
+    },
+    "Womens E-Mail": {
+      "purchase": {
+        "difference_pp": 0.3111057511085258,
+        "relative_lift": 0.5433130436982172,
+        "simultaneous_95_ci_pp": [
+          0.12671500398781055,
+          0.49549649822924097
+        ],
+        "p_bonferroni": 0.00031421025821336984
+      },
+      "spend": {
+        "difference_usd": 0.4244122159365967,
+        "exploratory_95_ci_usd": [
+          0.170135321619972,
+          0.680506271020327
+        ]
+      },
+      "baseline_standardized_differences": {
+        "recency": 0.005180013205688683,
+        "history": 0.006510722458553667,
+        "mens": -0.008630731202832915,
+        "womens": 0.004946313992582152,
+        "newbie": 0.0025567009140795606,
+        "zip_code=Rural": 0.00395850560137286,
+        "zip_code=Surburban": -0.0010891197386245202,
+        "zip_code=Urban": -0.0017628666291550237,
+        "channel=Multichannel": -0.00528289712504171,
+        "channel=Phone": 0.008622833281250204,
+        "channel=Web": -0.005147863897421752
+      }
+    }
+  }
+}
